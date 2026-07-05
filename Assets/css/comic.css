@@ -1,0 +1,25 @@
+/* Sticky footer for Comic pages: footer appears at bottom of page, not fixed */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Push footer to the bottom when content is short */
+footer.navbar {
+  margin-top: auto;
+}
+
+/* Override any fixed positioning coming from Bootstrap's .fixed-bottom */
+.fixed-bottom {
+  position: static !important;
+  right: auto !important;
+  left: auto !important;
+  bottom: auto !important;
+}
+

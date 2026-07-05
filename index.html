@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HomePage</title>
+  <link rel="stylesheet" href="Assets/css/bootstrap.min.css">
+  <script src="Assets/js/bootstrap.bundle.js"></script>
+  <script src="https://kit.fontawesome.com/4e46303621.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="Assets/css/homepage.css">
+</head>
+
+<body>
+  <!-- Phần Đầu -->
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="homepage.html">
+        <img src="Assets/IMG/logo.png" width="40" height="40" alt="logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <form class="d-flex mx-auto">
+          <input class="form-control me-2" type="text" placeholder="Tìm kiếm truyện">
+          <button class="btn btn-primary" type="submit">Tìm Kiếm</button>
+        </form>
+        <div class="d-flex">
+          <a href="register.html"><button class="btn btn-primary me-2" type="button">Đăng Ký</button></a>
+          <a href="login.html"><button class="btn btn-primary" type="button">Đăng Nhập</button></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Thanh Navigation -->
+  <nav class="navbar navbar-expand-lg"
+    style="margin-top: 60px; background-color: #007bff; border-bottom: 2px solid #0056b3;">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navContent">
+        <div class="row w-100">
+          <div class="col-12">
+            <div class="row align-items-center justify-content-center">
+              <div class="col text-center">
+                <a class="nav-link text-white fw-bold py-2" href="homepage.html">Trang Chủ</a>
+              </div>
+              <div class="col text-center">
+                <div class="dropdown">
+                  <a class="nav-link dropdown-toggle text-white fw-bold py-2" href="#" role="button"
+                    data-bs-toggle="dropdown">
+                    Thể Loại
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="vientuong.html">Viễn Tưởng</a></li>
+                    <li><a class="dropdown-item" href="tinhcam.html">Tình Cảm</a></li>
+                    <li><a class="dropdown-item" href="hanhdong.html">Hành Động</a></li>
+                    <li><a class="dropdown-item" href="vothuat.html">Võ Thuật</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col text-center">
+                <div class="dropdown">
+                  <a class="nav-link dropdown-toggle text-white fw-bold py-2" href="#" role="button"
+                    data-bs-toggle="dropdown">
+                    Top Truyện Đọc Nhiều
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="topyear.html">Top Năm</a></li>
+                    <li><a class="dropdown-item" href="topmoth.html">Top Tháng</a></li>
+                    <li><a class="dropdown-item" href="topweek.html">Top Tuần</a></li>
+                    <li><a class="dropdown-item" href="topday.html">Top Ngày</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col text-center">
+                <a class="nav-link text-white fw-bold py-2" href="history.html">Lịch Sử</a>
+              </div>
+              <div class="col text-center">
+                <a class="nav-link text-white fw-bold py-2" href="save.html">Truyện Đã Lưu</a>
+              </div>
+              <div class="col text-center">
+                <a class="nav-link text-white fw-bold py-2" href="gioithieu.html">Giới Thiệu</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Phần truyện nổi bật -->
+  <div class="container">
+    <h3 style="color: aliceblue;" class="d-flex align-items-center mt-4 mb-3">
+      <span class="me-2"><i class="fas fa-fire" style="font-size: 36px; color: red;"></i></span>
+      <span>Truyện Nổi Bật</span>
+    </h3>
+    <div class="overflow-x-auto d-flex flex-nowrap py-2 gap-3">
+      <div class="card h-100 text-center" style="min-width:140px; max-width: 140px;">
+        <a href="PageInfo.html" class="text-decoration-none"><img src="Assets/IMG/t1nb.jpg" alt="tnb1"
+            class="rounded shadow-sm" style="width: 100%;height: 100%;">
+          <div class="mt-2">Truyện Nổi Bật 1 <br><small>Chương 11</small></div>
+        </a>
+      </div>
+      <div class="card h-100 text-center" style="min-width:140px; max-width: 140px;">
+        <a href="Pageinfo(2).html" class="text-decoration-none"><img src="Assets/IMG/t2nb.jpg" alt="tnb2"
+            class="rounded shadow-sm" style="width: 100%;height: 100%;">
+          <div class="mt-2">Truyện Nổi Bật 2 <br><small>Chương 22</small></div>
+        </a>
+      </div>
+      <div class="card h-100 text-center" style="min-width:140px; max-width: 140px;">
+        <a href="Pageinfo(3).html" class="text-decoration-none"><img src="Assets/IMG/t3nb.jpg" alt="tnb3"
+            class="rounded shadow-sm" style="width: 100%;height: 100%;">
+          <div class="mt-2">Truyện Nổi Bật 3 <br><small>Chương 33</small></div>
+        </a>
+      </div>
+      <div class="card h-100 text-center" style="min-width:140px; max-width: 140px;">
+        <a href="Pageinfo(4).html" class="text-decoration-none"><img src="Assets/IMG/t4nb.jpg" alt="tnb4"
+            class="rounded shadow-sm" style="width: 100%;height: 100%;">
+          <div class="mt-2">Truyện Nổi Bật 4 <br><small>Chương 44</small></div>
+        </a>
+      </div>
+      <div class="card h-100 text-center" style="min-width:140px; max-width: 140px;">
+        <a href="Pageinfo(5).html" class="text-decoration-none"><img src="Assets/IMG/t5nb.jpg" alt="tnb5"
+            class="rounded shadow-sm" style="width: 100%;height: 100%;">
+          <div class="mt-2">Truyện Nổi Bật 5 <br><small>Chương 55</small></div>
+        </a>
+      </div>
+      <div class="card h-100 text-center" style="min-width:140px; max-width: 140px;">
+        <a href="Pageinfo(6).html" class="text-decoration-none"><img src="Assets/IMG/t6nb.jpg" alt="tnb6"
+            class="rounded shadow-sm" style="width: 100%;height: 100%;">
+          <div class="mt-2">Truyện Nổi Bật 6<br><small>Chương 66</small></div>
+        </a>
+      </div>
+      <div class="card h-100 text-center" style="min-width:140px; max-width: 140px;">
+        <a href="Pageinfo(7).html" class="text-decoration-none"><img src="Assets/IMG/t7nb.jpg" alt="tnb7"
+            class="rounded shadow-sm" style="width: 100%;height: 100%;">
+          <div class="mt-2">Truyện Nổi Bật 7 <br><small>Chương 77</small></div>
+        </a>
+      </div>
+      <div class="card h-100 text-center" style="min-width:140px; max-width: 140px;">
+        <a href="Pageinfo(8).html" class="text-decoration-none"><img src="Assets/IMG/t8nb.jpg" alt="tnb8"
+            class="rounded shadow-sm" style="width: 100%;height: 100%;">
+          <div class="mt-2">Truyện Nổi Bật 8 <br><small>Chương 88</small></div>
+        </a>
+      </div>
+      <div class="card h-100 text-center" style="min-width:140px; max-width: 140px;">
+        <a href="Pageinfo(9).html" class="text-decoration-none"><img src="Assets/IMG/t9nb.jpg" alt="tnb9"
+            class="rounded shadow-sm" style="width: 100%;height: 100%;">
+          <div class="mt-2">Truyện Nổi Bật 9 <br><small>Chương 99</small></div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Phần truyện mới cập nhật -->
+  <div class="container">
+    <h3 style="color: aliceblue;" class="d-flex align-items-center mt-4 mb-3">
+      <span class="me-2"><i class="fas fa-cloud-upload" style="font-size: 36px; color: aliceblue;"></i></span>
+      <span>Truyện Mới Cập Nhật</span>
+    </h3>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-3">
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic.html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t1.jpg" alt="t1">
+            <div class="mt-2">Truyện 1 <br><small>Chương 11</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(2).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t2.jpg"
+              alt="t2">
+            <div class="mt-2">Truyện 2 <br><small>Chương 12</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="comic(3).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t3.jpg"
+              alt="t3">
+            <div class="mt-2">Truyện 3 <br><small>Chương 13</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(4).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t4.jpg"
+              alt="t4">
+            <div class="mt-2">Truyện 4 <br><small>Chương 14</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(5).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t5.jpg"
+              alt="t5">
+            <div class="mt-2">Truyện 5 <br><small>Chương 15</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(6).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t6.jpg"
+              alt="t6">
+            <div class="mt-2">Truyện 6 <br><small>Chương 16</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(7).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t7.jpg"
+              alt="t7">
+            <div class="mt-2">Truyện 7 <br><small>Chương 17</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(8).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t8.jpg"
+              alt="t8">
+            <div class="mt-2">Truyện 8 <br><small>Chương 19</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(9).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t9.jpg"
+              alt="t9">
+            <div class="mt-2">Truyện 9 <br><small>Chương 19</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(10).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t10.jpg"
+              alt="t10">
+            <div class="mt-2">Truyện 10 <br><small>Chương 110</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(11).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t11.jpg"
+              alt="t11">
+            <div class="mt-2">Truyện 11 <br><small>Chương 111</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(12).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t12.jpg"
+              alt="t12">
+            <div class="mt-2">Truyện 12 <br><small>Chương 112</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(13).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t13.jpg"
+              alt="t13">
+            <div class="mt-2">Truyện 13 <br><small>Chương 113</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(14).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t14.jpg"
+              alt="t14">
+            <div class="mt-2">Truyện 14 <br><small>Chương 114</small></div>
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 text-center bg-transparent">
+          <a href="Comic(15).html" class="border border-black shadow text-decoration-none"><img src="Assets/IMG/t15.jpg"
+              alt="t15">
+            <div class="mt-2">Truyện 15 <br><small>Chương 115</small></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Phần nút xem thêm truyện -->
+  <div class="mt-4 text-center mb-lg-5">
+    <button class="btn btn-primary px-4 py-2" type="button">Xem Thêm Truyện</button>
+  </div>
+  <!-- Phần Chân Trang -->
+  <footer class="navbar navbar-dark bg-dark mt-5 fixed-bottom">
+    <div class="container-fluid d-flex justify-content-between align-items-center py-2">
+      <div class="navbar-brand d-flex align-items-center">
+        <a href="#" class="text-decoration-none d-flex align-items-center">
+          <img src="Assets/IMG/lh.jpg" alt="logolh" height="40px" width="60px" class="me-2">
+          <span>Fanpage</span>
+        </a>
+      </div>
+      <div class="text-center">
+        <p style="color: aliceblue; margin: 0;">Copyright 2025 <a href="#" style="color: aliceblue;">DML</a></p>
+      </div>
+      <div>
+        <a href="#" style="color: aliceblue; text-decoration: none;">Liên Hệ</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
